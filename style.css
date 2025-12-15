@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    /* background + dark overlay */
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("image.webp") no-repeat center/cover;
+}
+
+.container {
+    width: 350px;
+    height: 430px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,0.2);
+}
+
+.forms {
+    width: 200%;
+    height: 100%;
+    display: flex;
+    transition: 0.5s;
+}
+
+/* Slide register page */
+#check:checked ~ .forms {
+    transform: translateX(-50%);
+}
+
+.form {
+    width: 50%;
+    padding: 25px;
+    text-align: center;
+}
+
+header {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+form input[type="submit"] {
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+label {
+    display: block;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#check {
+    display: none;
+}
